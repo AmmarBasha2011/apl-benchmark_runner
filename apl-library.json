@@ -1,0 +1,20 @@
+{
+  "name": "benchmark_runner",
+  "package": "benchmark-runner",
+  "version": "1.0.0",
+  "title": "مكتبة benchmark_runner للغة APL",
+  "description": "مكتبة benchmark_runner للغة APL. كلمات عربية للغة APL تلف حزمة benchmark_runner.",
+  "entry": "benchmark_runner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "benchmark-runner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "benchmark_runner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-benchmark_runner"
+}
