@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة benchmark_runner للغة APL
 
 مكتبة benchmark_runner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `benchmark_runner`.
